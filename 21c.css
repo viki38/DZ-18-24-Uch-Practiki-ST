@@ -1,0 +1,11 @@
+#list .done {
+  text-decoration: line-through;
+  color: #888;
+}
+
+.mark {
+  margin-left: 10px;
+  cursor: pointer;
+  color: #007bff;
+  font-size: 0.9em;
+}
